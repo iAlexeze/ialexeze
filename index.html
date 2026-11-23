@@ -716,6 +716,48 @@
         <span class="project-link">Custom resource migrations</span>
       </div>
     </div>
+
+    <div class="project-card fade-in" style="margin-top: 2rem;">
+      <div class="project-card-header">
+        <span class="project-badge">Open Source Tool · jig <span data-repo="intentd/jig"></span></span>
+      </div>
+      <h3>A Kubernetes environment you develop in, and prove</h3>
+      <p>
+        <strong>jig</strong> declares a Kubernetes environment and the checks that prove
+        it correct, in one YAML file: services written as in Docker Compose, data
+        services from the operators production uses, Helm charts and manifests.
+        jig up stands it up to develop in, with its ports on localhost;
+        <code>jig it</code> stands it up on a throwaway cluster, checks it and tears it
+        down; CI runs the same file and always gets a report. It started inside Inrun,
+        which runs its end-to-end tests with it.
+      </p>
+      <div class="project-links">
+        <a href="https://github.com/intentd/jig" class="project-link" target="_blank" rel="noopener">github.com/intentd/jig ↗</a>
+        <span class="project-link">Go CLI and library</span>
+        <span class="project-link">Develop, test and CI on Kubernetes</span>
+      </div>
+    </div>
+
+    <div class="project-card fade-in" style="margin-top: 2rem;">
+      <div class="project-card-header">
+        <span class="project-badge">Open Source Tool · once <span data-repo="intentd/once"></span></span>
+      </div>
+      <h3>Run it once, however many replicas start</h3>
+      <p>
+        Some work belongs to a release, not to each replica: a database migration,
+        seeding data, creating a bucket or a topic. <strong>once</strong> gives a
+        Deployment a step that runs once per release: every replica runs it on startup,
+        one does the work, the others wait for it, then they all start. It is an init
+        container and a Kubernetes Lease, so there is nothing to install and nothing
+        new to learn; a crashed or failed run is picked up by the next replica. It works
+        the same under Argo CD, Helm or plain kubectl, and jig proves it.
+      </p>
+      <div class="project-links">
+        <a href="https://github.com/intentd/once" class="project-link" target="_blank" rel="noopener">github.com/intentd/once ↗</a>
+        <span class="project-link">Go CLI</span>
+        <span class="project-link">Startup tasks, once per release</span>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -814,6 +856,8 @@
         <span class="skill-tag primary">KEL</span>
         <span class="skill-tag primary">KOME</span>
         <span class="skill-tag primary">kubewright</span>
+        <span class="skill-tag primary">jig</span>
+        <span class="skill-tag primary">once</span>
         <span class="skill-tag primary">Terraform</span>
         <span class="skill-tag primary">ArgoCD</span>
         <span class="skill-tag primary">GitHub Actions</span>
